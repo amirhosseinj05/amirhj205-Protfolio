@@ -9,5 +9,4 @@
   <circle cx="640" cy="120" r="65" fill="#ffffff" fill-opacity="0.15" />
   <circle cx="130" cy="410" r="80" fill="#ffffff" fill-opacity="0.10" />
   <text x="400" y="245" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="700" fill="#ffffff" text-anchor="middle">Company Landing Page</text>
-  <text x="400" y="295" font-family="Inter, Arial, sans-serif" font-size="22" fill="#ffffff" fill-opacity="0.85" text-anchor="middle">Project screenshot placeholder</text>
 </svg>

@@ -35,16 +35,16 @@ export const projects = [
   },
   {
     id: 3,
-    title: 'Company Landing Page',
+    title: 'Landing Page',
     description:
-      'A responsive marketing page for a fake local company, built as a practise project from a Figma design.',
+      'A responsive clothing store landing page built with React, and Bootstrap, featuring product showcases, testimonials, FAQ, and a contact form.',
     image: projectImage3,
     imageAlt: 'Screenshot placeholder of the Company Landing Page project',
-    tech: ['HTML', 'CSS', 'Bootstrap'],
-    github: 'https://github.com/alexcarter-dev/company-landing',
-    demo: 'https://company-landing-demo.vercel.app',
+    tech: ['React','HTML', 'CSS', 'Bootstrap'],
+    github: 'https://github.com/amirhosseinj05/Landing-page',
+    demo: 'https://landing-pageah.netlify.app/',
     details:
-      'I received a simple Figma file and rebuilt it pixel by pixel with Bootstrap grid utilities. The page includes a sticky navigation bar, a hero section, a pricing table and a contact form. The goal of this project was to get comfortable with flexbox, the grid system and writing custom CSS only where Bootstrap was not enough.',
+      'A responsive landing page for a clothing store, built with React, and Bootstrap. It includes a hero section, product categories, best sellers, customer testimonials, an Instagram-style gallery, an FAQ accordion, and a contact form with client-side validation. All content (products, prices, text, and images) is stored in separate data files, so it can be updated easily without touching the components, and the layout adapts to mobile, tablet, and desktop screens.',
   },
   {
     id: 4,

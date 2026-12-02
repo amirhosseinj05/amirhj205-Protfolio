@@ -22,16 +22,16 @@ export const projects = [
   },
   {
     id: 2,
-    title: 'Task Manager',
+    title: 'Search Film',
     description:
-      'A small to-do application with drag-free reordering, filters and data saved in the browser.',
+      'A movie search app built with React, Vite, and Bootstrap that uses the OMDb API to find movies and show their details.',
     image: projectImage2,
     imageAlt: 'Screenshot placeholder of the Task Manager project',
-    tech: ['React', 'Bootstrap', 'localStorage'],
-    github: 'https://github.com/alexcarter-dev/task-manager',
-    demo: 'https://task-manager-demo.vercel.app',
+    tech: ['React', 'Bootstrap', 'REST API'],
+    github: 'https://github.com/amirhosseinj05/Search-Film',
+    demo: 'https://search-filmah.netlify.app/',
     details:
-      'The Task Manager keeps everything in localStorage, so no backend is needed. You can add, complete and delete tasks, and filter the list with All / Active / Done buttons. I built it while learning about controlled forms and conditional rendering, and it is the project I use to practise writing clean component code.',
+      'A movie search app built with React, Vite, and Bootstrap, powered by the OMDb API. Users can search for any movie, browse results as a card grid, and open a details modal with the plot, genre, director, cast, and IMDb rating. It also includes loading and error states and a favorites list saved in localStorage, so it persists after a page refresh.',
   },
   {
     id: 3,

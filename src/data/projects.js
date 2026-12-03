@@ -46,17 +46,4 @@ export const projects = [
     details:
       'I received a simple Figma file and rebuilt it pixel by pixel with Bootstrap grid utilities. The page includes a sticky navigation bar, a hero section, a pricing table and a contact form. The goal of this project was to get comfortable with flexbox, the grid system and writing custom CSS only where Bootstrap was not enough.',
   },
-  {
-    id: 4,
-    title: 'Network Toolkit',
-    description:
-      'A set of small browser tools for students: a subnet calculator, a DNS lookup explainer and a header inspector.',
-    image: projectImage4,
-    imageAlt: 'Screenshot placeholder of the Network Toolkit project',
-    tech: ['React', 'Bootstrap', 'Networking'],
-    github: 'https://github.com/alexcarter-dev/network-toolkit',
-    demo: 'https://network-toolkit-demo.vercel.app',
-    details:
-      'Built during my networking course, this app calculates subnet masks and broadcast addresses from an IP address and shows the result step by step. It helped me connect two of my interests, front-end development and computer networks, and it is the project I am most proud of explaining in interviews.',
-  },
 ]

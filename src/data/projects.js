@@ -54,7 +54,6 @@ export const projects = [
     image: projectImage4,
     imageAlt: 'Screenshot placeholder of the Network Toolkit project',
     tech: ['HTML', 'CSS', 'JavaScript',],
-    github: 'https://github.com/alexcarter-dev/network-toolkit',
     demo: 'https://garmazashop.com/',
     details:
       'an industrial e-commerce platform for heating elements and thermocouples, including product pages, categories, and shopping cart functionality.',

@@ -1,7 +1,7 @@
 import projectImage1 from '../assets/admin-dashboard.svg'
 import projectImage2 from '../assets/project-2.svg'
 import projectImage3 from '../assets/project-3.svg'
-import projectImage4 from '../assets/project-4.svg'
+import projectImage4 from '../assets/project-4.jpg'
 
 // Projects shown in the portfolio grid.
 // TODO: replace with your own projects.
@@ -48,15 +48,15 @@ export const projects = [
   },
   {
     id: 4,
-    title: 'Network Toolkit',
+    title: 'Garmaza Shop',
     description:
-      'A set of small browser tools for students: a subnet calculator, a DNS lookup explainer and a header inspector.',
+      'Designed and developed the frontend of Garmaza Shop, an online store specializing in industrial heating elements and thermocouples.',
     image: projectImage4,
     imageAlt: 'Screenshot placeholder of the Network Toolkit project',
-    tech: ['React', 'Bootstrap', 'Networking'],
+    tech: ['HTML', 'CSS', 'JavaScript',],
     github: 'https://github.com/alexcarter-dev/network-toolkit',
-    demo: 'https://network-toolkit-demo.vercel.app',
+    demo: 'https://garmazashop.com/',
     details:
-      'Built during my networking course, this app calculates subnet masks and broadcast addresses from an IP address and shows the result step by step. It helped me connect two of my interests, front-end development and computer networks, and it is the project I am most proud of explaining in interviews.',
+      'an industrial e-commerce platform for heating elements and thermocouples, including product pages, categories, and shopping cart functionality.',
   },
 ]

@@ -1,4 +1,4 @@
-import projectImage1 from '../assets/project-1.svg'
+import projectImage1 from '../assets/admin-dashboard.svg'
 import projectImage2 from '../assets/project-2.svg'
 import projectImage3 from '../assets/project-3.svg'
 import projectImage4 from '../assets/project-4.svg'
@@ -9,41 +9,54 @@ import projectImage4 from '../assets/project-4.svg'
 export const projects = [
   {
     id: 1,
-    title: 'Weather Dashboard',
+    title: 'Admin  Dashboard',
     description:
-      'A weather app that shows the forecast for any city using a free API, with a five-day outlook and unit switching.',
+      'A modern, responsive admin dashboard built with React and Bootstrap, featuring data visualization, user management, authentication, and interactive data tables.',
     image: projectImage1,
-    imageAlt: 'Screenshot placeholder of the Weather Dashboard project',
+    imageAlt: 'Screenshot placeholder of the Admin Dashboard project',
     tech: ['React', 'Bootstrap', 'REST API'],
-    github: 'https://github.com/alexcarter-dev/weather-dashboard',
-    demo: 'https://weather-dashboard-demo.vercel.app',
+    github: 'https://github.com/amirhosseinj05/Admin-Dashboard',
+    demo: 'https://celebrated-lamington-c232ab.netlify.app/login',
     details:
-      'This was my first project that talked to a real API. I fetch the data with fetch(), handle the loading and error states, and store the last searched city in localStorage so it survives a page refresh. The layout is fully responsive: the forecast cards stack on mobile and sit in a row on desktop. I also added a simple unit toggle between Celsius and Fahrenheit.',
+      'Amir Admin is a modern and responsive admin dashboard built with React and Bootstrap, featuring a clean and user-friendly interface. It includes user management, interactive data tables, charts, forms, authentication, and advanced filtering options. Designed with a reusable component structure, it supports desktop, tablet, and mobile devices, with light and dark modes.',
   },
   {
     id: 2,
-    title: 'Task Manager',
+    title: 'Search Film',
     description:
-      'A small to-do application with drag-free reordering, filters and data saved in the browser.',
+      'A movie search app built with React, Vite, and Bootstrap that uses the OMDb API to find movies and show their details.',
     image: projectImage2,
     imageAlt: 'Screenshot placeholder of the Task Manager project',
-    tech: ['React', 'Bootstrap', 'localStorage'],
-    github: 'https://github.com/alexcarter-dev/task-manager',
-    demo: 'https://task-manager-demo.vercel.app',
+    tech: ['React', 'Bootstrap', 'REST API'],
+    github: 'https://github.com/amirhosseinj05/Search-Film',
+    demo: 'https://search-filmah.netlify.app/',
     details:
-      'The Task Manager keeps everything in localStorage, so no backend is needed. You can add, complete and delete tasks, and filter the list with All / Active / Done buttons. I built it while learning about controlled forms and conditional rendering, and it is the project I use to practise writing clean component code.',
+      'A movie search app built with React, Vite, and Bootstrap, powered by the OMDb API. Users can search for any movie, browse results as a card grid, and open a details modal with the plot, genre, director, cast, and IMDb rating. It also includes loading and error states and a favorites list saved in localStorage, so it persists after a page refresh.',
   },
   {
     id: 3,
-    title: 'Company Landing Page',
+    title: 'Landing Page',
     description:
-      'A responsive marketing page for a fake local company, built as a practise project from a Figma design.',
+      'A responsive clothing store landing page built with React, and Bootstrap, featuring product showcases, testimonials, FAQ, and a contact form.',
     image: projectImage3,
     imageAlt: 'Screenshot placeholder of the Company Landing Page project',
-    tech: ['HTML', 'CSS', 'Bootstrap'],
-    github: 'https://github.com/alexcarter-dev/company-landing',
-    demo: 'https://company-landing-demo.vercel.app',
+    tech: ['React','HTML', 'CSS', 'Bootstrap'],
+    github: 'https://github.com/amirhosseinj05/Landing-page',
+    demo: 'https://landing-pageah.netlify.app/',
     details:
-      'I received a simple Figma file and rebuilt it pixel by pixel with Bootstrap grid utilities. The page includes a sticky navigation bar, a hero section, a pricing table and a contact form. The goal of this project was to get comfortable with flexbox, the grid system and writing custom CSS only where Bootstrap was not enough.',
+      'A responsive landing page for a clothing store, built with React, and Bootstrap. It includes a hero section, product categories, best sellers, customer testimonials, an Instagram-style gallery, an FAQ accordion, and a contact form with client-side validation. All content (products, prices, text, and images) is stored in separate data files, so it can be updated easily without touching the components, and the layout adapts to mobile, tablet, and desktop screens.',
+  },
+  {
+    id: 4,
+    title: 'Network Toolkit',
+    description:
+      'A set of small browser tools for students: a subnet calculator, a DNS lookup explainer and a header inspector.',
+    image: projectImage4,
+    imageAlt: 'Screenshot placeholder of the Network Toolkit project',
+    tech: ['React', 'Bootstrap', 'Networking'],
+    github: 'https://github.com/alexcarter-dev/network-toolkit',
+    demo: 'https://network-toolkit-demo.vercel.app',
+    details:
+      'Built during my networking course, this app calculates subnet masks and broadcast addresses from an IP address and shows the result step by step. It helped me connect two of my interests, front-end development and computer networks, and it is the project I am most proud of explaining in interviews.',
   },
 ]
